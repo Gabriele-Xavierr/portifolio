@@ -3,203 +3,99 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Universo da Gabriele 💜</title>
-
-  <!-- Fontes elegantes e arredondadas -->
+  <title>Gabriele // Portfólio 💜</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="index.css">
 </head>
 <body>
 
-  <!-- Partículas flutuantes no fundo -->
-  <div class="particulas" aria-hidden="true">
-    <span>💜</span>
-    <span>✨</span>
-    <span>📖</span>
-    <span>🌸</span>
-    <span>💜</span>
-    <span>⭐</span>
-    <span>🦋</span>
-  </div>
+  <main class="bento-container">
 
-  <!-- Cabeçalho Flutuante -->
-  <header class="navbar">
-    <div class="logo">Gabriele <span>💜</span></div>
-    <nav class="menu">
-      <a href="#sobre">Sobre Mim</a>
-      <a href="#coisas-que-amo">O Que Amo</a>
-      <a href="#estante">Leituras</a>
-      <a href="#cantinho-bts">BTS & Borahae</a>
-      <a href="#amiguchos">Amiguchos</a>
-    </nav>
-  </header>
-
-  <main class="container">
-
-    <!-- 1. Boas-vindas / Hero -->
-    <section id="sobre" class="card-vidro hero">
-      <div class="avatar-moldura">
-        <div class="avatar">👩‍🎨</div>
-        <span class="badge-topo">ARMY & Leitora 💜</span>
+    <!-- Cartão 1: Cabeçalho Principal -->
+    <section class="card hero-card">
+      <div class="top-row">
+        <span class="pill-destaque">💜 0613</span>
+        <span class="detalhe-canto"></span>
       </div>
 
-      <span class="etiqueta-suave">✨ Bem-vindo ao meu cantinho na internet ✨</span>
-      <h1>Oi! Eu sou a <span class="texto-gradiente">Gabriele</span>!</h1>
-      <p class="descricao-hero">
-        Uma pessoa que acredita que a vida fica muito mais bonita com boa música, 
-        uma leitura tranquila de vez em quando e, acima de tudo, vendo os 
-        <strong>amiguchos sorrindo e felizes</strong> por aí.
+      <h1>Gabriele / gabi</h1>
+      <p class="subtitulo-hero">Músicas do BTS, leituras tranquilas e ver os amiguchos felizes</p>
+
+      <div class="tags-lista">
+        <span class="tag-outline">BTS</span>
+        <span class="tag-outline">Borahae</span>
+        <span class="tag-outline">Leitura</span>
+        <span class="tag-outline">Amiguchos</span>
+        <span class="tag-outline">Boas Energias</span>
+      </div>
+    </section>
+
+    <!-- Cartão 2: Sobre Mim -->
+    <section class="card sobre-card">
+      <span class="secao-label">01 // SOBRE MIM</span>
+      <p class="texto-sobre">
+        gosto de sites limpos e bonitinhos, e de aprender cada dia mais sobre as coisas que me fazem bem. 
+        adoro ouvir BTS no meu tempo livre, ler um bom livro de vez em quando sem pressa e, acima de tudo, 
+        ver todos os meus amiguchos sorrindo e conquistando o que desejam.
       </p>
-
-      <div class="pills-container">
-        <span class="pill">💜 Fã de BTS</span>
-        <span class="pill">📖 Leitora nas horas vagas</span>
-        <span class="pill">🌻 Amiguchos felizes</span>
-        <span class="pill">✨ Boas energias</span>
-      </div>
     </section>
 
-    <!-- 2. Os 3 Pilares da Gabriele -->
-    <section id="coisas-que-amo" class="card-vidro">
-      <h2>O Que Faz Meu Dia Brilhar ✨</h2>
-      <p class="subtitulo">Três coisas simples que deixam meu coração quentinho:</p>
+    <!-- Grade 2x2 inferior -->
+    <section class="grid-inferior">
 
-      <div class="grid-tres">
-        <article class="mini-card">
-          <div class="icone-box cor-1">🎶</div>
-          <h3>Ouvir BTS</h3>
-          <p>
-            Da energia contagiante de <em>Dynamite</em> ao conforto de <em>Spring Day</em> e <em>Magic Shop</em>. 
-            Sempre tem uma música perfeita para cada momento.
-          </p>
-        </article>
-
-        <article class="mini-card">
-          <div class="icone-box cor-2">📚</div>
-          <h3>Ler de Vez em Quando</h3>
-          <p>
-            Sem pressa e sem cobrança: abrir um bom livro em uma tarde calma, 
-            viajar nas histórias e marcar minhas frases preferidas.
-          </p>
-        </article>
-
-        <article class="mini-card">
-          <div class="icone-box cor-3">🤗</div>
-          <h3>Amiguchos Felizes</h3>
-          <p>
-            Nada supera dar boas risadas, mandar memes aleatórios e ver todo 
-            mundo da turma bem, leve e conquistando suas coisas.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <!-- 3. Estante Tranquila (Leituras) -->
-    <section id="estante" class="card-vidro">
-      <h2>Minha Estante Tranquila 📖</h2>
-      <p class="subtitulo">Leituras no meu próprio ritmo, só pelo prazer da história:</p>
-
-      <div class="estante-grid">
-        <div class="livro-card">
-          <span class="status-livro">Lendo agora 🌸</span>
-          <h3>Histórias que Aqueçem o Coração</h3>
-          <p>Capítulos curtinhos para ler antes de dormir com uma xícara de chá ou café.</p>
-          <div class="progresso-leitura">
-            <div class="progresso-texto">
-              <span>Progresso tranquilo</span>
-              <span>65%</span>
-            </div>
-            <div class="barra-track">
-              <div class="barra-fill" style="width: 65%;"></div>
-            </div>
-          </div>
+      <!-- Card 3: BTS -->
+      <article class="card mini-card">
+        <div class="card-header">
+          <span class="icone">💜</span>
+          <span class="badge-categoria">MÚSICA</span>
         </div>
-
-        <div class="livro-card">
-          <span class="status-livro">Favorito 💜</span>
-          <h3>Fantasias & Mundos Mágicos</h3>
-          <p>Aventuras cheias de amizade, coragem e reviravoltas que prendem a atenção.</p>
-          <div class="progresso-leitura">
-            <div class="progresso-texto">
-              <span>Concluído com carinho</span>
-              <span>100%</span>
-            </div>
-            <div class="barra-track">
-              <div class="barra-fill" style="width: 100%;"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. Cantinho Borahae (BTS) -->
-    <section id="cantinho-bts" class="card-vidro secao-bts">
-      <h2>Cantinho Borahae 💜</h2>
-      <p class="subtitulo">Um espaço roxinho inspirado nos 7 integrantes:</p>
-
-      <blockquote class="citacao-bts">
-        <span class="aspas">❝</span>
+        <h2>BTS & Borahae</h2>
         <p>
-          "Roxo é a última cor do arco-íris. Borahae significa que eu vou confiar em você e amar você por muito tempo."
+          Ouvir BTS melhora qualquer dia. De músicas animadas até aquelas mais calmas como Spring Day e Magic Shop (recomendo muito).
         </p>
-        <cite>— Inspiração BTS & ARMY ✨</cite>
-      </blockquote>
+      </article>
 
-      <div class="playlist-box">
-        <h4>Minha Playlist Comfort 🎧</h4>
-        <div class="musicas-lista">
-          <span class="musica-tag">🎵 Magic Shop</span>
-          <span class="musica-tag">🌸 Spring Day</span>
-          <span class="musica-tag">🦋 Butterfly</span>
-          <span class="musica-tag">✨ Mikrokosmos</span>
-          <span class="musica-tag">💜 Euphoria</span>
+      <!-- Card 4: Leitura -->
+      <article class="card mini-card">
+        <div class="card-header">
+          <span class="icone">📖</span>
+          <span class="badge-categoria">HOBBY</span>
         </div>
-      </div>
-    </section>
+        <h2>Ler de Vez em Quando</h2>
+        <p>
+          Gosto de pegar um livro de vez em quando, ler no meu próprio ritmo e mergulhar em histórias diferentes numa tarde tranquila.
+        </p>
+      </article>
 
-    <!-- 5. Mural dos Amiguchos -->
-    <section id="amiguchos" class="card-vidro">
-      <h2>Mural dos Amiguchos 🌻</h2>
-      <p class="subtitulo">Porque a felicidade fica muito maior quando é compartilhada:</p>
-
-      <div class="mural-grid">
-        <div class="post-it nota-1">
-          <span class="pin">📌</span>
-          <p>"Se meus amiguchos estão felizes e dando risada, meu dia já valeu a pena!"</p>
+      <!-- Card 5: Amiguchos -->
+      <article class="card mini-card">
+        <div class="card-header">
+          <span class="icone">🌻</span>
+          <span class="badge-categoria">AMIZADE</span>
         </div>
+        <h2>Amiguchos Felizes</h2>
+        <p>
+          Adoro conversar, dar boas risadas e ver todo mundo da turma bem e feliz. A energia boa dos amigos deixa tudo mais leve.
+        </p>
+      </article>
 
-        <div class="post-it nota-2">
-          <span class="pin">💌</span>
-          <p>"Lembrete diário: beba água, ouça uma música boa e nunca esqueça o quanto você é especial."</p>
+      <!-- Card 6: Off-line -->
+      <article class="card mini-card">
+        <div class="card-header">
+          <span class="icone">🎧</span>
+          <span class="badge-categoria">OFF-LINE</span>
         </div>
+        <h2>Descansar & Curtir</h2>
+        <p>
+          Gosto de ficar de boa ouvindo minha playlist favorita, tomando algo quentinho e aproveitando momentos simples sem pressa.
+        </p>
+      </article>
 
-        <div class="post-it nota-3">
-          <span class="pin">🌈</span>
-          <p>"Sempre torcendo pelas conquistas de cada um de vocês. Contem comigo para tudo!"</p>
-        </div>
-      </div>
-
-      <!-- Caixa de recadinho rápido -->
-      <form class="form-recado" action="#amiguchos">
-        <h3>Deixe um recadinho fofo para a Gabriele ✨</h3>
-        <div class="linha-inputs">
-          <input type="text" placeholder="Seu nome ou apelido 🌸" required>
-          <input type="text" placeholder="Uma música ou livro legal 🎶" required>
-        </div>
-        <textarea rows="3" placeholder="Escreva algo legal para alegrar o dia... 💜" required></textarea>
-        <button type="submit" class="btn-principal">Enviar Carinho 🚀</button>
-      </form>
     </section>
 
   </main>
-
-  <!-- Rodapé -->
-  <footer class="rodape">
-    <p>Feito especialmente para <strong>Gabriele</strong> 💜 • Borahae & Boas Leituras ✨</p>
-  </footer>
 
 </body>
 </html>
