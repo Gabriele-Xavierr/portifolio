@@ -2,155 +2,164 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfólio da Gabriele 💜</title>
   
-  <!-- Fontes fofas do Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <!-- Fontes do Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  
   <link rel="stylesheet" href="index.css">
 </head>
 <body>
 
-  <!-- Detalhes decorativos flutuando no fundo -->
-  <div class="fundo-fofo">
-    <span>💜</span>
-    <span>✨</span>
-    <span>🌸</span>
-    <span>💜</span>
-    <span>⭐</span>
-    <span>🦋</span>
+  <!-- Fundo com partículas flutuantes -->
+  <div class="fundo-particulas" aria-hidden="true">
+    <span>💜</span><span>✨</span><span>🌸</span><span>💜</span><span>⭐</span><span>🦋</span>
   </div>
 
-  <!-- Cabeçalho e Menu -->
-  <header>
-    <div class="logo">Gabriele 💜</div>
-    <nav>
-      <a href="#sobre">Sobre Mim</a>
-      <a href="#habilidades">Habilidades</a>
+  <!-- Menu de Navegação Sticky -->
+  <header class="navbar-moderna">
+    <div class="logo">Gabriele <span>💜</span></div>
+    <nav class="nav-links">
+      <a href="#sobre">Sobre</a>
+      <a href="#habilidades">Skills</a>
       <a href="#projetos">Projetos</a>
-      <a href="#bts">Cantinho BTS</a>
+      <a href="#bts">Borahae</a>
       <a href="#contato">Contato</a>
     </nav>
   </header>
 
   <!-- Conteúdo Principal -->
-  <main>
+  <main class="container-principal">
 
-    <!-- 1. Apresentação (Hero) -->
-    <section id="sobre" class="caixa apresentacao">
-      <div class="foto-perfil">👩‍🎨</div>
-      <span class="etiqueta-topo">✨ Bem-vinda ao meu portfólio ✨</span>
-      <h1>Olá! Eu sou a <span>Gabriele</span> 💜</h1>
-      <p class="descricao">
-        Estudante, criativa e apaixonada por arte, design e tecnologia. 
-        Adoro transformar ideias simples em projetos fofos, organizados e cheios de carinho 
-        enquanto ouço minhas músicas favoritas do BTS!
+    <!-- Seção Hero -->
+    <section id="sobre" class="card-vidro hero-section">
+      <div class="avatar-container">
+        <div class="avatar-circulo">👩‍🎨</div>
+        <div class="badge-status">ARMY ✨</div>
+      </div>
+
+      <span class="pill-badge">✨ Portfólio Criativo 2026</span>
+      <h1>Olá, eu sou a <span class="destaque-gradiente">Gabriele</span>!</h1>
+      <p class="hero-desc">
+        Desenvolvedora em formação e designer apaixonada por estética pastel, papelaria fofa 
+        e tecnologia. Transformando linhas de código em experiências cheias de carinho.
       </p>
 
-      <!-- Lista de interesses -->
-      <div class="interesses">
-        <span>🎨 Ilustração</span>
-        <span>💻 HTML & CSS</span>
-        <span>🎶 ARMY & Música</span>
-        <span>📖 Papelaria Fofa</span>
+      <div class="tags-container">
+        <span class="tag">🎨 UI/UX Design</span>
+        <span class="tag">💻 HTML5 & CSS3</span>
+        <span class="tag">🎶 BTS & K-Pop</span>
       </div>
     </section>
 
-    <!-- 2. Minhas Habilidades (Barrinhas de Progresso) -->
-    <section id="habilidades" class="caixa">
+    <!-- Seção Habilidades -->
+    <section id="habilidades" class="card-vidro">
       <h2>Minhas Habilidades ⭐</h2>
-      <p class="subtitulo">O que eu gosto de fazer e estou aprendendo:</p>
+      <p class="section-subtitle">Tecnologias e competências que estou dominando:</p>
 
-      <div class="lista-habilidades">
-        <div class="item-habilidade">
-          <div class="texto-habilidade">
-            <span>Design & Paletas Pastel</span>
-            <span>95%</span>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-header">
+            <span>🎨 Design & Estética Visual</span>
+            <span class="percent">95%</span>
           </div>
-          <div class="barra-fundo">
-            <div class="barra-preenchida" style="width: 95%;"></div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: 95%;"></div>
           </div>
         </div>
 
-        <div class="item-habilidade">
-          <div class="texto-habilidade">
-            <span>HTML5 & CSS3</span>
-            <span>85%</span>
+        <div class="skill-card">
+          <div class="skill-header">
+            <span>💻 HTML5 & CSS3 Moderno</span>
+            <span class="percent">90%</span>
           </div>
-          <div class="barra-fundo">
-            <div class="barra-preenchida" style="width: 85%;"></div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: 90%;"></div>
           </div>
         </div>
 
-        <div class="item-habilidade">
-          <div class="texto-habilidade">
-            <span>Desenho & Edição Criativa</span>
-            <span>90%</span>
+        <div class="skill-card">
+          <div class="skill-header">
+            <span>⚡ Organização & Criatividade</span>
+            <span class="percent">92%</span>
           </div>
-          <div class="barra-fundo">
-            <div class="barra-preenchida" style="width: 90%;"></div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: 92%;"></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. Meus Projetos -->
-    <section id="projetos" class="caixa">
+    <!-- Seção Projetos -->
+    <section id="projetos" class="card-vidro">
       <h2>Meus Projetos 🌸</h2>
-      <p class="subtitulo">Alguns trabalhinhos feitos com muito amor:</p>
-      
-      <div class="lista-projetos">
-        <div class="cartao">
-          <div class="capa-projeto capa-1">🎨</div>
-          <span class="tag-projeto">Ilustração</span>
-          <h3>Adesivos Chibi</h3>
-          <p>Coleção de desenhos digitais fofos com gatinhos, estrelas e corações roxos.</p>
-        </div>
+      <p class="section-subtitle">Trabalhos recentes desenvolvidos com dedicação:</p>
 
-        <div class="cartao">
-          <div class="capa-projeto capa-2">💻</div>
-          <span class="tag-projeto">Web Design</span>
-          <h3>Portfólio Borahae</h3>
-          <p>Este site criado com HTML e CSS para apresentar na aula de programação.</p>
-        </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-banner banner-1">🌷</div>
+          <div class="project-info">
+            <span class="project-tag">Web Design</span>
+            <h3>Diário Borahae</h3>
+            <p>Aplicação web interativa para controle de rotina e metas diárias em tons lilás.</p>
+          </div>
+        </article>
 
-        <div class="cartao">
-          <div class="capa-projeto capa-3">📓</div>
-          <span class="tag-projeto">Organização</span>
-          <h3>Planner Semanal</h3>
-          <p>Modelo de agenda visual para organizar tarefas da escola e metas pessoais.</p>
-        </div>
+        <article class="project-card">
+          <div class="project-banner banner-2">🎨</div>
+          <div class="project-info">
+            <span class="project-tag">Ilustração</span>
+            <h3>Stickers Chibi</h3>
+            <p>Coleção exclusiva de artes digitais e adesivos temáticos inspirados em fofura.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-banner banner-3">📓</div>
+          <div class="project-info">
+            <span class="project-tag">Organização</span>
+            <h3>Planner Escolar</h3>
+            <p>Layout estruturado e responsivo focado em produtividade para estudantes.</p>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- 4. Cantinho BTS & Paleta de Cores -->
-    <section id="bts" class="caixa destaque-bts">
+    <!-- Seção Cantinho BTS -->
+    <section id="bts" class="card-vidro bts-section">
       <h2>Cantinho Borahae 💜</h2>
-      <p class="citacao">
-        "Roxo é a última cor do arco-íris. Borahae significa que eu vou confiar e amar você por muito tempo."
-      </p>
+      <div class="quote-box">
+        <span class="quote-symbol">❝</span>
+        <p>"Roxo é a última cor do arco-íris. Borahae significa que eu vou confiar em você e amar você por muito tempo."</p>
+      </div>
 
-      <p class="titulo-paleta">Minha Paleta de Cores Favorita 🎨</p>
-      <div class="paleta-cores">
-        <div class="cor" style="background-color: #f3e8ff;">#F3E8FF</div>
-        <div class="cor" style="background-color: #d8b4fe;">#D8B4FE</div>
-        <div class="cor cor-escura" style="background-color: #9333ea;">#9333EA</div>
-        <div class="cor" style="background-color: #fbcfe8;">#FBCFE8</div>
+      <p class="palette-title">Paleta de Cores do Projeto 🎨</p>
+      <div class="color-palette">
+        <div class="color-chip" style="background: #f3e8ff;">#F3E8FF</div>
+        <div class="color-chip" style="background: #d8b4fe;">#D8B4FE</div>
+        <div class="color-chip dark" style="background: #9333ea;">#9333EA</div>
+        <div class="color-chip" style="background: #fbcfe8;">#FBCFE8</div>
       </div>
     </section>
 
-    <!-- 5. Contato -->
-    <section id="contato" class="caixa">
+    <!-- Seção Contato -->
+    <section id="contato" class="card-vidro">
       <h2>Vamos Conversar? 💌</h2>
-      <p class="subtitulo">Deixe um recadinho fofo ou me chame nas redes!</p>
+      <p class="section-subtitle">Tem um projeto em mente ou quer trocar ideias? Envie uma mensagem!</p>
 
-      <form class="formulario" action="#contato">
-        <input type="text" placeholder="Seu nome ✨" required>
-        <input type="email" placeholder="Seu e-mail 📩" required>
-        <textarea rows="3" placeholder="Escreva sua mensagem aqui... 💜" required></textarea>
-        <button type="submit" class="botao">Enviar Recadinho 🚀</button>
+      <form class="contact-form" action="#contato">
+        <div class="input-group">
+          <input type="text" placeholder="Seu nome ✨" required>
+          <input type="email" placeholder="Seu e-mail 📩" required>
+        </div>
+        <textarea rows="4" placeholder="Escreva sua mensagem carinhosa aqui... 💜" required></textarea>
+        <button type="submit" class="btn-submit">Enviar Mensagem 🚀</button>
       </form>
 
-      <div class="redes-sociais">
+      <div class="social-links">
         <a href="#sobre">Instagram 🌸</a>
         <a href="#sobre">Pinterest 📌</a>
         <a href="#sobre">GitHub 💻</a>
@@ -160,8 +169,8 @@
   </main>
 
   <!-- Rodapé -->
-  <footer>
-    <p>Feito com 💜 por <strong>Gabriele</strong> • Borahae ✨ (2026)</p>
+  <footer class="site-footer">
+    <p>Feito com 💜 por <strong>Gabriele</strong> • Borahae ✨ 2026</p>
   </footer>
 
 </body>
