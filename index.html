@@ -3,174 +3,202 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfólio da Gabriele 💜</title>
-  
-  <!-- Fontes do Google -->
+  <title>Universo da Gabriele 💜</title>
+
+  <!-- Fontes elegantes e arredondadas -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
-  
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="index.css">
 </head>
 <body>
 
-  <!-- Fundo com partículas flutuantes -->
-  <div class="fundo-particulas" aria-hidden="true">
-    <span>💜</span><span>✨</span><span>🌸</span><span>💜</span><span>⭐</span><span>🦋</span>
+  <!-- Partículas flutuantes no fundo -->
+  <div class="particulas" aria-hidden="true">
+    <span>💜</span>
+    <span>✨</span>
+    <span>📖</span>
+    <span>🌸</span>
+    <span>💜</span>
+    <span>⭐</span>
+    <span>🦋</span>
   </div>
 
-  <!-- Menu de Navegação Sticky -->
-  <header class="navbar-moderna">
+  <!-- Cabeçalho Flutuante -->
+  <header class="navbar">
     <div class="logo">Gabriele <span>💜</span></div>
-    <nav class="nav-links">
-      <a href="#sobre">Sobre</a>
-      <a href="#habilidades">Skills</a>
-      <a href="#projetos">Projetos</a>
-      <a href="#bts">Borahae</a>
-      <a href="#contato">Contato</a>
+    <nav class="menu">
+      <a href="#sobre">Sobre Mim</a>
+      <a href="#coisas-que-amo">O Que Amo</a>
+      <a href="#estante">Leituras</a>
+      <a href="#cantinho-bts">BTS & Borahae</a>
+      <a href="#amiguchos">Amiguchos</a>
     </nav>
   </header>
 
-  <!-- Conteúdo Principal -->
-  <main class="container-principal">
+  <main class="container">
 
-    <!-- Seção Hero -->
-    <section id="sobre" class="card-vidro hero-section">
-      <div class="avatar-container">
-        <div class="avatar-circulo">👩‍🎨</div>
-        <div class="badge-status">ARMY ✨</div>
+    <!-- 1. Boas-vindas / Hero -->
+    <section id="sobre" class="card-vidro hero">
+      <div class="avatar-moldura">
+        <div class="avatar">👩‍🎨</div>
+        <span class="badge-topo">ARMY & Leitora 💜</span>
       </div>
 
-      <span class="pill-badge">✨ Portfólio Criativo 2026</span>
-      <h1>Olá, eu sou a <span class="destaque-gradiente">Gabriele</span>!</h1>
-      <p class="hero-desc">
-        Desenvolvedora em formação e designer apaixonada por estética pastel, papelaria fofa 
-        e tecnologia. Transformando linhas de código em experiências cheias de carinho.
+      <span class="etiqueta-suave">✨ Bem-vindo ao meu cantinho na internet ✨</span>
+      <h1>Oi! Eu sou a <span class="texto-gradiente">Gabriele</span>!</h1>
+      <p class="descricao-hero">
+        Uma pessoa que acredita que a vida fica muito mais bonita com boa música, 
+        uma leitura tranquila de vez em quando e, acima de tudo, vendo os 
+        <strong>amiguchos sorrindo e felizes</strong> por aí.
       </p>
 
-      <div class="tags-container">
-        <span class="tag">🎨 UI/UX Design</span>
-        <span class="tag">💻 HTML5 & CSS3</span>
-        <span class="tag">🎶 BTS & K-Pop</span>
+      <div class="pills-container">
+        <span class="pill">💜 Fã de BTS</span>
+        <span class="pill">📖 Leitora nas horas vagas</span>
+        <span class="pill">🌻 Amiguchos felizes</span>
+        <span class="pill">✨ Boas energias</span>
       </div>
     </section>
 
-    <!-- Seção Habilidades -->
-    <section id="habilidades" class="card-vidro">
-      <h2>Minhas Habilidades ⭐</h2>
-      <p class="section-subtitle">Tecnologias e competências que estou dominando:</p>
+    <!-- 2. Os 3 Pilares da Gabriele -->
+    <section id="coisas-que-amo" class="card-vidro">
+      <h2>O Que Faz Meu Dia Brilhar ✨</h2>
+      <p class="subtitulo">Três coisas simples que deixam meu coração quentinho:</p>
 
-      <div class="skills-grid">
-        <div class="skill-card">
-          <div class="skill-header">
-            <span>🎨 Design & Estética Visual</span>
-            <span class="percent">95%</span>
-          </div>
-          <div class="progress-track">
-            <div class="progress-fill" style="width: 95%;"></div>
-          </div>
-        </div>
-
-        <div class="skill-card">
-          <div class="skill-header">
-            <span>💻 HTML5 & CSS3 Moderno</span>
-            <span class="percent">90%</span>
-          </div>
-          <div class="progress-track">
-            <div class="progress-fill" style="width: 90%;"></div>
-          </div>
-        </div>
-
-        <div class="skill-card">
-          <div class="skill-header">
-            <span>⚡ Organização & Criatividade</span>
-            <span class="percent">92%</span>
-          </div>
-          <div class="progress-track">
-            <div class="progress-fill" style="width: 92%;"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Seção Projetos -->
-    <section id="projetos" class="card-vidro">
-      <h2>Meus Projetos 🌸</h2>
-      <p class="section-subtitle">Trabalhos recentes desenvolvidos com dedicação:</p>
-
-      <div class="projects-grid">
-        <article class="project-card">
-          <div class="project-banner banner-1">🌷</div>
-          <div class="project-info">
-            <span class="project-tag">Web Design</span>
-            <h3>Diário Borahae</h3>
-            <p>Aplicação web interativa para controle de rotina e metas diárias em tons lilás.</p>
-          </div>
+      <div class="grid-tres">
+        <article class="mini-card">
+          <div class="icone-box cor-1">🎶</div>
+          <h3>Ouvir BTS</h3>
+          <p>
+            Da energia contagiante de <em>Dynamite</em> ao conforto de <em>Spring Day</em> e <em>Magic Shop</em>. 
+            Sempre tem uma música perfeita para cada momento.
+          </p>
         </article>
 
-        <article class="project-card">
-          <div class="project-banner banner-2">🎨</div>
-          <div class="project-info">
-            <span class="project-tag">Ilustração</span>
-            <h3>Stickers Chibi</h3>
-            <p>Coleção exclusiva de artes digitais e adesivos temáticos inspirados em fofura.</p>
-          </div>
+        <article class="mini-card">
+          <div class="icone-box cor-2">📚</div>
+          <h3>Ler de Vez em Quando</h3>
+          <p>
+            Sem pressa e sem cobrança: abrir um bom livro em uma tarde calma, 
+            viajar nas histórias e marcar minhas frases preferidas.
+          </p>
         </article>
 
-        <article class="project-card">
-          <div class="project-banner banner-3">📓</div>
-          <div class="project-info">
-            <span class="project-tag">Organização</span>
-            <h3>Planner Escolar</h3>
-            <p>Layout estruturado e responsivo focado em produtividade para estudantes.</p>
-          </div>
+        <article class="mini-card">
+          <div class="icone-box cor-3">🤗</div>
+          <h3>Amiguchos Felizes</h3>
+          <p>
+            Nada supera dar boas risadas, mandar memes aleatórios e ver todo 
+            mundo da turma bem, leve e conquistando suas coisas.
+          </p>
         </article>
       </div>
     </section>
 
-    <!-- Seção Cantinho BTS -->
-    <section id="bts" class="card-vidro bts-section">
+    <!-- 3. Estante Tranquila (Leituras) -->
+    <section id="estante" class="card-vidro">
+      <h2>Minha Estante Tranquila 📖</h2>
+      <p class="subtitulo">Leituras no meu próprio ritmo, só pelo prazer da história:</p>
+
+      <div class="estante-grid">
+        <div class="livro-card">
+          <span class="status-livro">Lendo agora 🌸</span>
+          <h3>Histórias que Aqueçem o Coração</h3>
+          <p>Capítulos curtinhos para ler antes de dormir com uma xícara de chá ou café.</p>
+          <div class="progresso-leitura">
+            <div class="progresso-texto">
+              <span>Progresso tranquilo</span>
+              <span>65%</span>
+            </div>
+            <div class="barra-track">
+              <div class="barra-fill" style="width: 65%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="livro-card">
+          <span class="status-livro">Favorito 💜</span>
+          <h3>Fantasias & Mundos Mágicos</h3>
+          <p>Aventuras cheias de amizade, coragem e reviravoltas que prendem a atenção.</p>
+          <div class="progresso-leitura">
+            <div class="progresso-texto">
+              <span>Concluído com carinho</span>
+              <span>100%</span>
+            </div>
+            <div class="barra-track">
+              <div class="barra-fill" style="width: 100%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Cantinho Borahae (BTS) -->
+    <section id="cantinho-bts" class="card-vidro secao-bts">
       <h2>Cantinho Borahae 💜</h2>
-      <div class="quote-box">
-        <span class="quote-symbol">❝</span>
-        <p>"Roxo é a última cor do arco-íris. Borahae significa que eu vou confiar em você e amar você por muito tempo."</p>
-      </div>
+      <p class="subtitulo">Um espaço roxinho inspirado nos 7 integrantes:</p>
 
-      <p class="palette-title">Paleta de Cores do Projeto 🎨</p>
-      <div class="color-palette">
-        <div class="color-chip" style="background: #f3e8ff;">#F3E8FF</div>
-        <div class="color-chip" style="background: #d8b4fe;">#D8B4FE</div>
-        <div class="color-chip dark" style="background: #9333ea;">#9333EA</div>
-        <div class="color-chip" style="background: #fbcfe8;">#FBCFE8</div>
+      <blockquote class="citacao-bts">
+        <span class="aspas">❝</span>
+        <p>
+          "Roxo é a última cor do arco-íris. Borahae significa que eu vou confiar em você e amar você por muito tempo."
+        </p>
+        <cite>— Inspiração BTS & ARMY ✨</cite>
+      </blockquote>
+
+      <div class="playlist-box">
+        <h4>Minha Playlist Comfort 🎧</h4>
+        <div class="musicas-lista">
+          <span class="musica-tag">🎵 Magic Shop</span>
+          <span class="musica-tag">🌸 Spring Day</span>
+          <span class="musica-tag">🦋 Butterfly</span>
+          <span class="musica-tag">✨ Mikrokosmos</span>
+          <span class="musica-tag">💜 Euphoria</span>
+        </div>
       </div>
     </section>
 
-    <!-- Seção Contato -->
-    <section id="contato" class="card-vidro">
-      <h2>Vamos Conversar? 💌</h2>
-      <p class="section-subtitle">Tem um projeto em mente ou quer trocar ideias? Envie uma mensagem!</p>
+    <!-- 5. Mural dos Amiguchos -->
+    <section id="amiguchos" class="card-vidro">
+      <h2>Mural dos Amiguchos 🌻</h2>
+      <p class="subtitulo">Porque a felicidade fica muito maior quando é compartilhada:</p>
 
-      <form class="contact-form" action="#contato">
-        <div class="input-group">
-          <input type="text" placeholder="Seu nome ✨" required>
-          <input type="email" placeholder="Seu e-mail 📩" required>
+      <div class="mural-grid">
+        <div class="post-it nota-1">
+          <span class="pin">📌</span>
+          <p>"Se meus amiguchos estão felizes e dando risada, meu dia já valeu a pena!"</p>
         </div>
-        <textarea rows="4" placeholder="Escreva sua mensagem carinhosa aqui... 💜" required></textarea>
-        <button type="submit" class="btn-submit">Enviar Mensagem 🚀</button>
-      </form>
 
-      <div class="social-links">
-        <a href="#sobre">Instagram 🌸</a>
-        <a href="#sobre">Pinterest 📌</a>
-        <a href="#sobre">GitHub 💻</a>
+        <div class="post-it nota-2">
+          <span class="pin">💌</span>
+          <p>"Lembrete diário: beba água, ouça uma música boa e nunca esqueça o quanto você é especial."</p>
+        </div>
+
+        <div class="post-it nota-3">
+          <span class="pin">🌈</span>
+          <p>"Sempre torcendo pelas conquistas de cada um de vocês. Contem comigo para tudo!"</p>
+        </div>
       </div>
+
+      <!-- Caixa de recadinho rápido -->
+      <form class="form-recado" action="#amiguchos">
+        <h3>Deixe um recadinho fofo para a Gabriele ✨</h3>
+        <div class="linha-inputs">
+          <input type="text" placeholder="Seu nome ou apelido 🌸" required>
+          <input type="text" placeholder="Uma música ou livro legal 🎶" required>
+        </div>
+        <textarea rows="3" placeholder="Escreva algo legal para alegrar o dia... 💜" required></textarea>
+        <button type="submit" class="btn-principal">Enviar Carinho 🚀</button>
+      </form>
     </section>
 
   </main>
 
   <!-- Rodapé -->
-  <footer class="site-footer">
-    <p>Feito com 💜 por <strong>Gabriele</strong> • Borahae ✨ 2026</p>
+  <footer class="rodape">
+    <p>Feito especialmente para <strong>Gabriele</strong> 💜 • Borahae & Boas Leituras ✨</p>
   </footer>
 
 </body>
